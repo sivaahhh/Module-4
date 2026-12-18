@@ -1,4 +1,6 @@
 ## Dictionary Operations in Python: Merging Two Dictionaries
+# NAME: SIVA SAKTHI A 
+# REG NO:212224223005
 
 ## 🎯 Aim
 To write a Python program that merges **two dictionaries** and combines their key-value pairs.
@@ -11,8 +13,18 @@ To write a Python program that merges **two dictionaries** and combines their ke
 
 ## 🧾 Program
 
-Add code here
+~~~
+dict1 = {'a': 10, 'b': 20}
+dict2 = {'c': 30, 'd': 40}
 
+def merge():
+    result = {**dict1, **dict2}
+    print(result)
+
+merge()
+~~~
 ## Output
+<img width="416" height="62" alt="image" src="https://github.com/user-attachments/assets/a1368a54-05c2-4823-b84f-7a0a6764db90" />
 
 ## Result
+Thus, the Python program was executed successfully to merge two dictionaries using the ** unpacking operator.
